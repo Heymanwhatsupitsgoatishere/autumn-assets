@@ -164,6 +164,10 @@
 "sha1": "07e03b4075b0",
 "size": 40510
 },
+"linkstart-arc.png": {
+"sha1": "574a610e1ec6",
+"size": 21099
+},
 "mascots/konata/base.png": {
 "sha1": "c9fd6dc3147b",
 "size": 107473
@@ -553,5 +557,5 @@
 "size": 4308
 }
 },
-"version": 7
+"version": 8
 }
