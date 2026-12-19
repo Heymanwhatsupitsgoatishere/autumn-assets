@@ -4,9 +4,17 @@
 "sha1": "c61150b90271",
 "size": 7808
 },
+"Christmas/frost-toast.png": {
+"sha1": "1d1b44a5c60f",
+"size": 162233
+},
 "Christmas/header.png": {
 "sha1": "7c8c274ac3d3",
 "size": 500825
+},
+"Christmas/peppermint.png": {
+"sha1": "1454b3e85115",
+"size": 365
 },
 "Christmas/santa-hat.png": {
 "sha1": "ac9162f54a14",
@@ -573,5 +581,5 @@
 "size": 4308
 }
 },
-"version": 9
+"version": 10
 }
