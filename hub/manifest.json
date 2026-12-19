@@ -1,5 +1,21 @@
 {
 "files": {
+"Christmas/event.png": {
+"sha1": "c61150b90271",
+"size": 7808
+},
+"Christmas/header.png": {
+"sha1": "7c8c274ac3d3",
+"size": 500825
+},
+"Christmas/santa-hat.png": {
+"sha1": "ac9162f54a14",
+"size": 1017229
+},
+"Christmas/snow.png": {
+"sha1": "bc5384840ad4",
+"size": 88179
+},
 "fonts/JetBrainsMono-500.ttf": {
 "sha1": "0aa2f161a0e2",
 "size": 57808
@@ -557,5 +573,5 @@
 "size": 4308
 }
 },
-"version": 8
+"version": 9
 }
