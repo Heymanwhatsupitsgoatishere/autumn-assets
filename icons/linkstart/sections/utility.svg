@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#FFFFFF" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="matrix(1.0007042 0 0 0.99378882 0.047051056 -0.01863354)">
+    <g transform="rotate(22 12 12)"><path d="M7.7 4Q7.7 2.6 9 2.6H15Q16.3 2.6 16.3 4Q16.3 5.3 15 5.3H9Q7.7 5.3 7.7 4ZM8.1 6.9H15.9L16 9.2C23.8 13.9 20.7 22 12 22C3.3 22 .2 13.9 8 9.2ZM10.3 8.7L10.2 10.8Q6.6 12 6.3 15Q9.4 15 11.7 13.2Q14.5 11.5 17 13Q16.1 11.8 13.8 10.8L13.7 8.7ZM12.6 16.3A1.5 1.5 0 1 0 15.6 16.3A1.5 1.5 0 1 0 12.6 16.3ZM9.1 18.2A1 1 0 1 0 11.1 18.2A1 1 0 1 0 9.1 18.2Z"/></g>
+    <path transform="translate(5.1 5.3) scale(3.2)" d="M0 -1C.2 -.27 .27 -.2 1 0C.27 .2 .2 .27 0 1C-.2 .27 -.27 .2 -1 0C-.27 -.2 -.2 -.27 0 -1Z"/>
+    <circle cx="20.8" cy="11.5" r="1.15"/>
+  </g>
+</svg>
